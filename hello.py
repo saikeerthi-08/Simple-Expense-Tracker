@@ -1,5 +1,3 @@
-# Simple Expense Tracker
-# Developed in Python 3.x
 
 expenses = []  # List to store expense records (each record is a dictionary)
 
